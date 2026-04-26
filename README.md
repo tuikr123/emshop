@@ -216,37 +216,6 @@ location / {
 
 ---
 
-## 目录结构
-
-```text
-EMSHOP/
-├── admin/                  # 后台管理入口与后台功能模块
-├── user/                   # 用户中心、用户订单、余额、分站等页面
-├── content/
-│   ├── blog/               # 博客/文章模板
-│   ├── cache/              # 缓存目录
-│   ├── common/             # 公共前端组件
-│   ├── log/                # 日志目录
-│   ├── plugins/            # 插件目录
-│   ├── static/             # 静态资源
-│   ├── templates/          # 前台商城模板
-│   └── uploadfile/         # 上传资源目录
-├── include/
-│   ├── controller/         # 控制器
-│   ├── lib/                # 核心类库
-│   ├── model/              # 数据模型
-│   └── service/            # 服务层
-├── config.php              # 数据库配置文件，安装后生成正式配置
-├── index.php               # 前台入口
-├── init.php                # 系统初始化文件
-├── install.php             # 安装向导
-├── robots.txt              # 搜索引擎抓取规则
-├── rss.php                 # RSS 输出
-└── license.txt             # 开源协议
-```
-
----
-
 ## 常用后台模块
 
 - 控制台：查看系统状态、版本信息、环境信息
