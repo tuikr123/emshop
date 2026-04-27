@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/EMSHOP-v1.2.72-blue" alt="EMSHOP Version">
-  <img src="https://img.shields.io/badge/PHP-%3E%3D7.2-777BB4" alt="PHP Version">
+  <img src="https://img.shields.io/badge/PHP-%3E%3D7.4-777BB4" alt="PHP Version">
   <img src="https://img.shields.io/badge/MySQL-%3E%3D5.6-4479A1" alt="MySQL Version">
   <img src="https://img.shields.io/badge/License-GPLv3-green" alt="License">
 </p>
